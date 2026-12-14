@@ -199,7 +199,7 @@ flutter test
 
 ---
 
-## Ecosystem Benchmarks (from `SOC_Presentation_v3.pptx`)
+## Ecosystem Benchmarks 
 
 - **Security Hardening**: PBKDF2 SHA-256 (100k iterations, salted), TOTP MFA enforced for Super Admin, 15-minute access tokens with refresh rotation, and full audit trails.
 - **Detection Models**:
