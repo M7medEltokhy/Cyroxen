@@ -1,0 +1,26 @@
+# Native splash configuration.
+#
+# The Android/iOS launch window shows this (brand color + logo) the instant
+# the process starts — before the Flutter engine boots — then hands off to
+# the animated Flutter splash in feature/auth/presentation/splash_screen.dart.
+#
+# Regenerate after changing: dart run flutter_native_splash:create
+flutter_native_splash:
+  # Same token as AppColors.dark.background.
+  color: "#0F203A"
+  color_dark: "#0F203A"
+  image: assets/images/splash.png
+  image_dark: assets/images/splash.png
+
+  # Hide the native splash as soon as the first Flutter frame renders
+  # (see FlutterNativeSplash.remove() in the splash screen).
+  android_gravity: center
+  ios_content_mode: center
+  fullscreen: true
+
+  android_12:
+    # Android 12+ draws its own system splash: brand color + centered icon.
+    color: "#0F203A"
+    color_dark: "#0F203A"
+    image: assets/images/splash.png
+    image_dark: assets/images/splash.png
